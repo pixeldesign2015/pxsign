@@ -1,0 +1,56 @@
+{
+  "video": "work/cut.mp4",
+  "duration": 60.0,
+  "beats": [
+    {
+      "id": "B01",
+      "start": 0.0,
+      "end": 4.1,
+      "text": "If you've been asking Claude to edit your whole video in one prompt",
+      "view": "face"
+    },
+    {
+      "id": "B02",
+      "start": 4.1,
+      "end": 9.8,
+      "text": "I was a video editor for more than 15 years",
+      "view": "small",
+      "trigger": "number",
+      "reason": "says a number (15 years) - credibility stat",
+      "graphic": { "kind": "number", "on_screen_text": ["15 years"], "at": 7.2 }
+    },
+    {
+      "id": "B03",
+      "start": 9.8,
+      "end": 17.5,
+      "text": "the cut, the beat map, your look, the motion, B-roll and sound, and the check - six jobs",
+      "view": "full",
+      "trigger": "list",
+      "reason": "names a list of six jobs",
+      "graphic": {
+        "kind": "list",
+        "on_screen_text": ["6 jobs"],
+        "items": ["Cut", "Beat map", "Look", "Motion", "B-roll & sound", "Check"],
+        "at": 10.0
+      }
+    },
+    {
+      "id": "B04",
+      "start": 17.5,
+      "end": 22.0,
+      "text": "when you say a coffee bar at 6am",
+      "view": "small",
+      "trigger": "picture",
+      "reason": "something the viewer can picture",
+      "graphic": { "kind": "other", "on_screen_text": ["6am"], "at": 19.1 },
+      "broll": "stock clip: espresso machine in an empty cafe at dawn"
+    },
+    {
+      "id": "B05",
+      "start": 22.0,
+      "end": 60.0,
+      "text": "fewer graphics make a video feel more premium, and the rest of this explanation stays on my face",
+      "view": "face"
+    }
+  ]
+}

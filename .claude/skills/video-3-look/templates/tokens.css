@@ -1,0 +1,44 @@
+/* Design system tokens - every graphic in every video reads this file.
+   Copy to .claude/video-library/design-systems/<name>/tokens.css and fill in.
+   Rules: ONE accent color. TWO fonts. Change looks here, never in a single graphic. */
+:root {
+  /* Color: one accent + neutrals */
+  --accent: #ff4d2e;
+  --accent-ink: #ffffff;          /* text on accent */
+  --ink: #111214;                 /* main text */
+  --ink-muted: #5b5f66;
+  --surface: rgba(255, 255, 255, 0.86);
+  --surface-strong: #ffffff;
+  --stroke: rgba(17, 18, 20, 0.08);
+  --scrim: rgba(0, 0, 0, 0.35);   /* behind full-screen graphics */
+
+  /* Type: two fonts */
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-text: 'Inter', system-ui, sans-serif;
+  --title-size: 96px;             /* 1920x1080; portrait x1.35 */
+  --stat-size: 220px;             /* portrait x1.4 */
+  --body-size: 40px;
+  --label-size: 26px;
+  --tracking-tight: -0.02em;
+
+  /* Spacing + shape */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --safe-x: 96px;                 /* keep text inside these margins */
+  --safe-y: 72px;
+  --radius: 28px;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  --glass-blur: 18px;
+
+  /* Motion (seconds) - one calm move, done just before the word */
+  --in-duration: 0.4;
+  --in-ease: 'power2.out';
+  --in-distance: 24px;            /* slide distance; 0 = pure fade */
+  --out-duration: 0.35;
+  --out-ease: 'power2.in';
+  --stagger: 0.12;                /* list items, one per spoken word */
+  --lead: 0.15;                   /* graphic finishes this long before its word */
+}
