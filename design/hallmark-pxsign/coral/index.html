@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PxSign by Pixel Design: send a document, get it back signed</title>
+<meta name="description" content="Upload a PDF, choose who signs, place the fields and send. PxSign by Pixel Design handles reminders and keeps a certificate of every signing.">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="wordmark" href="#main">PxSign</a>
+    <a class="nav__link" href="#how">How it works</a>
+    <a class="nav__link" href="#reminders">Reminders</a>
+    <a class="nav__link" href="https://app.sign.pixeldesign.io">Sign in</a>
+    <a class="btn btn--ink btn--sm" href="https://app.sign.pixeldesign.io/signup">Create account</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero desk">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>Send the lease. Get it back signed.</h1>
+        <p class="lead">Upload a PDF, mark where people sign, and PxSign does the rest.</p>
+        <div class="actions">
+          <a class="btn btn--ink" href="https://app.sign.pixeldesign.io/signup">Create your account</a>
+          <a class="btn btn--card" href="#how">See how it works</a>
+        </div>
+      </div>
+
+      <div class="paperwork" data-slot="hero-desk" data-kind="product" data-alt="A tenancy agreement signed in PxSign" role="img" aria-label="A sample tenancy agreement on a desk, both signature lines filled in and the word Signed pressed into the paper">
+        <div class="sheet stock" data-keep>
+          <p class="sheet__from">Example Lettings</p>
+          <p class="sheet__title">Tenancy agreement</p>
+          <p class="sheet__meta"><span>12 Example Street</span><span>Draft 2</span></p>
+          <div class="sheet__lines" aria-hidden="true"><i></i><i></i><i></i><i class="short"></i><i></i><i class="short"></i></div>
+          <div class="sheet__sign">
+            <div><span class="ink-sig">A. Example</span><small>Landlord</small></div>
+            <div><span class="ink-sig">S. Sample</span><small>Tenant</small></div>
+          </div>
+          <span class="pressed">Signed</span>
+        </div>
+        <div class="envelope stock" data-keep>
+          <div class="envelope__window">tenant@example.com</div>
+          <p class="envelope__note">Sent with PxSign</p>
+        </div>
+        <div class="card-note stock" data-keep>
+          <p>Certificate of signing</p>
+          <p class="fig">2 of 2 signed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="container how__grid">
+      <div class="how__pin">
+        <div class="editor stock" data-slot="editor" data-kind="product" data-alt="The PxSign document editor" role="img" aria-label="A sample document in the PxSign editor with a signature field and a date field placed for the tenant">
+          <div class="editor__bar" data-keep><span>Tenancy agreement</span><span class="tag">Draft</span></div>
+          <div class="editor__page" data-keep>
+            <i></i><i></i><i class="short"></i><i></i>
+            <span class="field field--sig">Signature: tenant</span>
+            <span class="field field--date">Date</span>
+          </div>
+          <ul class="editor__people" data-keep>
+            <li><b>Landlord</b> Signer</li>
+            <li><b>Tenant</b> Signer</li>
+            <li><b>Agent</b> CC</li>
+          </ul>
+        </div>
+      </div>
+      <div class="how__steps">
+        <h2>From PDF to signed in four moves</h2>
+        <ol class="moves">
+          <li><h3>Upload your PDF</h3><p>Drag it in. Files up to 50&nbsp;MB.</p></li>
+          <li><h3>Add who takes part</h3><p>Signers, approvers, viewers, or a copy for someone. Set an order if it matters.</p></li>
+          <li><h3>Place the fields</h3><p>Signature, initials, name, date, checkboxes and more: ten kinds in all.</p></li>
+          <li><h3>Send it</h3><p>Everyone gets an email with their own link. You see who has signed.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="board" id="reminders">
+    <div class="container board__grid">
+      <p class="big-fig"><span class="num">5</span><span class="unit">days</span></p>
+      <div class="board__text">
+        <h2>Nobody has to chase.</h2>
+        <p class="lead">If someone hasn’t signed after five days, PxSign reminds them, then every two days until they do.</p>
+        <p class="board__small">Change the timing for your whole team, or for one document.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="other" id="signer">
+    <div class="container other__grid">
+      <div class="other__head">
+        <h2>What the other person sees</h2>
+        <p class="lead">One email, one button. No account needed unless you ask for one.</p>
+        <div class="groove" role="radiogroup" aria-label="Their role">
+          <button type="button" role="radio" aria-checked="true" data-role="signer">Signer</button>
+          <button type="button" role="radio" aria-checked="false" data-role="approver">Approver</button>
+          <button type="button" role="radio" aria-checked="false" data-role="viewer">Viewer</button>
+        </div>
+      </div>
+      <article class="mail stock" aria-live="polite">
+        <p class="mail__from">From Example Lettings, via PxSign</p>
+        <h3 class="mail__title" data-mail-title>Please sign “Tenancy agreement”</h3>
+        <p data-mail-body>Example Lettings has sent you a document to sign. It takes a minute.</p>
+        <span class="btn btn--ink mail__btn" data-mail-btn>Sign document</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="link-close" id="direct-link">
+    <div class="container link-close__grid">
+      <div>
+        <h2>One link for people you haven’t met</h2>
+        <p class="lead">Turn a template into a link. Whoever opens it fills in their details and signs.</p>
+        <p class="link-close__uses">Put it on your website, in an email, or on a QR code at the front desk.</p>
+      </div>
+      <div class="link-card stock">
+        <label for="dlink">Your direct link</label>
+        <div class="link-card__row">
+          <input id="dlink" value="app.sign.pixeldesign.io/d/your-link" readonly>
+          <a class="btn btn--ink" href="https://app.sign.pixeldesign.io/signup">Make one</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="letter">
+  <div class="container letter__grid">
+    <div>
+      <p class="letter__close">Questions about whether e-signatures hold up where you are? Our docs explain ESIGN, UETA and eIDAS in plain terms.</p>
+      <p class="letter__sig">Pixel Design</p>
+    </div>
+    <ul class="letter__links">
+      <li><a href="https://app.sign.pixeldesign.io/signup">Create account</a></li>
+      <li><a href="https://app.sign.pixeldesign.io">Sign in</a></li>
+      <li><a href="https://docs.sign.pixeldesign.io/docs/users">Help</a></li>
+      <li><a href="https://docs.sign.pixeldesign.io/docs/compliance">Compliance</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const copy = {
+    signer: ['Please sign “Tenancy agreement”', 'Example Lettings has sent you a document to sign. It takes a minute.', 'Sign document'],
+    approver: ['Please approve “Tenancy agreement”', 'Example Lettings needs your approval before this goes out for signature.', 'Approve document'],
+    viewer: ['Please view “Tenancy agreement”', 'Example Lettings has shared a document for you to read and confirm you saw it.', 'View document'],
+  };
+  const t = document.querySelector('[data-mail-title]'), b = document.querySelector('[data-mail-body]'), btn = document.querySelector('[data-mail-btn]');
+  const radios = [...document.querySelectorAll('.groove [role="radio"]')];
+  const pick = (r) => {
+    radios.forEach((x) => x.setAttribute('aria-checked', String(x === r)));
+    const [a, c, d] = copy[r.dataset.role]; t.textContent = a; b.textContent = c; btn.textContent = d;
+  };
+  radios.forEach((r, i) => {
+    r.addEventListener('click', () => pick(r));
+    r.addEventListener('keydown', (e) => {
+      const n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!n) { return; }
+      e.preventDefault(); const next = radios[(i + n + radios.length) % radios.length]; next.focus(); pick(next);
+    });
+  });
+})();
+</script>
+</body>
+</html>

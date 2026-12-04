@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PxSign by Pixel Design: paperwork that comes back signed</title>
+<meta name="description" content="Send any PDF and PxSign takes it to everyone who needs to sign, in the order you choose, with reminders and a certificate at the end.">
+<link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="mast">
+  <div class="container mast__inner">
+    <a class="mast__word" href="#main">PxSign</a>
+    <nav class="mast__nav" aria-label="Main">
+      <a href="#route">Where it goes</a>
+      <a href="#roles">Who does what</a>
+      <a href="#questions">Questions</a>
+      <a href="https://app.sign.pixeldesign.io">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="banner">
+    <div class="container banner__grid">
+      <div>
+        <h1>Paperwork that comes back signed.</h1>
+        <p class="lead">Send any PDF and PxSign takes it to everyone who signs.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://app.sign.pixeldesign.io/signup">Create your account</a>
+          <a class="btn" href="#route">Follow a document</a>
+        </div>
+      </div>
+      <div class="banner__art" data-slot="hero-sheet" data-kind="product" data-alt="A contract in PxSign with a signature field" role="img" aria-label="A sample contract on torn paper, a yellow Sign here tab beside the signature line">
+        <div class="sheet sheet--blue" data-keep><i></i></div>
+        <div class="sheet sheet--doc" data-keep>
+          <i></i>
+          <div class="doc">
+            <p class="doc__title">Cleaning contract</p>
+            <p class="doc__from">Example Cleaning Co.</p>
+            <span class="doc__line"></span><span class="doc__line"></span><span class="doc__line doc__line--short"></span>
+            <div class="doc__sign"><span class="tab">Sign here</span><span class="doc__rule"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="route" id="route">
+    <div class="container">
+      <div class="route__head">
+        <h2>Where your document goes</h2>
+        <p class="lead">You pick who signs, and in what order.</p>
+      </div>
+      <ol class="map" aria-label="Diagram: the route a document takes through PxSign">
+        <li class="stop stop--you"><span class="stop__who">You</span><span class="stop__what">Upload the PDF, place the fields</span></li>
+        <li class="stop"><span class="stop__who">First signer</span><span class="stop__what">Gets an email and signs</span></li>
+        <li class="stop"><span class="stop__who">Second signer</span><span class="stop__what">Goes next, if you set an order</span></li>
+        <li class="stop"><span class="stop__who">A copy</span><span class="stop__what">Goes to anyone on CC</span></li>
+        <li class="stop stop--done"><span class="stop__who">Done</span><span class="stop__what">The signed PDF and its certificate</span></li>
+      </ol>
+      <p class="route__aside">Slow signer? A reminder goes out after five days, then every two.</p>
+    </div>
+  </section>
+
+  <section class="roles" id="roles">
+    <div class="container roles__grid">
+      <div>
+        <h2>Who does what</h2>
+        <p class="lead">Give each person a role when you add them.</p>
+        <div class="pills" role="radiogroup" aria-label="Role">
+          <button type="button" role="radio" aria-checked="true" data-r="0">Signer</button>
+          <button type="button" role="radio" aria-checked="false" data-r="1">Approver</button>
+          <button type="button" role="radio" aria-checked="false" data-r="2">Viewer</button>
+          <button type="button" role="radio" aria-checked="false" data-r="3">CC</button>
+        </div>
+      </div>
+      <div class="role-card" aria-live="polite">
+        <p class="role-card__name" data-role-name>Signer</p>
+        <p class="role-card__line" data-role-line>They <mark>must sign</mark> before the document is done.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="questions">
+    <div class="container faq__grid">
+      <h2>Questions people ask first</h2>
+      <div class="faq__list">
+        <details>
+          <summary>What can I send?</summary>
+          <p>Any PDF up to 50&nbsp;MB.</p>
+        </details>
+        <details>
+          <summary>Do signers need an account?</summary>
+          <p>No, unless you ask for one.</p>
+        </details>
+        <details>
+          <summary>I send the same form often</summary>
+          <p>Save it as a template, or share it as one link anyone can sign.</p>
+        </details>
+        <details>
+          <summary>Is an e-signature legal?</summary>
+          <p><a href="https://docs.sign.pixeldesign.io/docs/compliance">Read our guide</a> to ESIGN, UETA and eIDAS.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="container close__inner">
+      <h2>Send your first document today.</h2>
+      <a class="btn btn--ink" href="https://app.sign.pixeldesign.io/signup">Create your account</a>
+    </div>
+  </section>
+</main>
+
+<footer class="letter">
+  <div class="container letter__grid">
+    <p class="letter__note">Made by Pixel Design, for everyone who still prints things just to sign them.</p>
+    <ul class="letter__links">
+      <li><a href="https://app.sign.pixeldesign.io">Sign in</a></li>
+      <li><a href="https://docs.sign.pixeldesign.io/docs/users">Help</a></li>
+      <li><a href="https://docs.sign.pixeldesign.io/docs/compliance">Compliance</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const roles = [
+    ['Signer', 'They <mark>must sign</mark> before the document is done.'],
+    ['Approver', 'They <mark>must approve</mark> it. A signature is optional.'],
+    ['Viewer', 'They <mark>confirm they read it</mark>. Nothing to sign.'],
+    ['CC', 'They <mark>get a copy</mark> when everyone else is finished.'],
+  ];
+  const name = document.querySelector('[data-role-name]'), line = document.querySelector('[data-role-line]');
+  const pills = [...document.querySelectorAll('.pills [role="radio"]')];
+  const pick = (p) => {
+    pills.forEach((x) => x.setAttribute('aria-checked', String(x === p)));
+    const [n, l] = roles[Number(p.dataset.r)]; name.textContent = n; line.innerHTML = l;
+  };
+  pills.forEach((p, i) => {
+    p.addEventListener('click', () => pick(p));
+    p.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) { return; }
+      e.preventDefault(); const n = pills[(i + d + pills.length) % pills.length]; n.focus(); pick(n);
+    });
+  });
+})();
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
