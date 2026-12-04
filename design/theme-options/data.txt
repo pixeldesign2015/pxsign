@@ -1,0 +1,12 @@
+coral|Coral|Warm paper desk, real-looking contracts and envelopes, soft rounded sans-serif. Coral accent.
+garden|Garden|Warm oat paper, deep green ink, friendly serif headings. Keeps your green.
+dose|Dose|Morning paper, soft modern sans, rounded buttons, one green. Feels like a simple consumer app.
+atelier|Atelier|Limewash paper, light elegant serif, calm daylight photos. Premium and quiet.
+ink|Ink|Crisp white paper, plain bold sans, one teal. Very clear and straightforward.
+loom|Loom|Ecru paper, classic book serif, deep indigo. Traditional, trustworthy, law-office feel.
+studio|Studio|Clean proof paper, warm serif headings, orange guides. Crafted, made-by-people feel.
+grid|Grid|White poster paper, big friendly sans, flat blue fields. Swiss, bold and simple.
+refract|Refract|Sunlit white with soft water light, light sans, pool blue. Airy and calm.
+hum|Hum|Cream paper, rounded sans, torn-paper edges, cheerful colours. Most playful.
+bloom|Bloom|Warm off-white with soft terracotta glows, rounded parts. Warm and gentle.
+terrazzo|Terrazzo|Off-white, white cards with ink outlines, wide headings, rust accent. Modern and tidy.
