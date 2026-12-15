@@ -32,6 +32,14 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "ai-slop-detector": {
+      "commit": "95d550706040191b0e75f1d89296a648bacb126e",
+      "computedHash": "3ba38edb77ad4d32b558f4f7e476e10bc13dbc228704e249b284828ae81f3cd7",
+      "installMode": "copy",
+      "skillPath": "skills/ai-slop-detector/SKILL.md",
+      "source": "FeedHive/ai-slop-detector",
+      "sourceType": "github"
+    },
     "analytics": {
       "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
       "computedHash": "03520f3205d1bc19696a59ffe7f48e50e388cdfbde2edc93d2523e9b900e1f87",
