@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "ai-marketing-hub-claude-ads": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-ads"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "paid-ads@ai-marketing-hub-claude-ads": true
+  }
+}

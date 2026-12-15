@@ -57,6 +57,7 @@ logs.json
 # claude
 .claude/*
 !.claude/skills/
+!.claude/settings.json
 CLAUDE.md
 
 # agents
